@@ -24,7 +24,7 @@ The prototype integrates an **ESP32-WROOM-32** DevKit and an **MPU-6500** (GY-92
 
 | Top View (ESP32 + MPU-6500 Module) | Bottom View (Perfboard Point-to-Point Wiring) |
 | :---: | :---: |
-| ![Hardware Front](docs/esp32_mpu6500_front.jpeg) | ![Hardware Back](docs/esp32_mpu6500_back.jpeg) |
+| ![Hardware Front](docs/esp32&mpu6500_front.png) | ![Hardware Back](docs/esp32&mpu6500_back.png) |
 
 ### Pinout Connections (I2C @ 400 kHz)
 
