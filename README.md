@@ -57,7 +57,7 @@ Install these libraries via **Sketch > Include Library > Manage Libraries**:
 ### 3. Configure Credentials (`Section 1`)
 Open `firmware/vibration_monitoring/vibration_monitoring.ino` and update your Wi-Fi credentials, `ntfy` topic, and vibration threshold:
 
-![Firmware Configuration](docs/code.png)
+
 
 ```cpp
 const char* WIFI_SSID     = "YOUR_WIFI_SSID";
